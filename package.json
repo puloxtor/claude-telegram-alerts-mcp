@@ -1,0 +1,30 @@
+{
+  "name": "claude-telegram-alerts-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Get Telegram alerts from Claude. A self-hosted remote MCP server for Cloudflare Workers.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["mcp", "mcp-server", "remote-mcp", "claude", "claude-code", "telegram", "telegram-bot", "notifications", "alerts", "cloudflare-workers"],
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "BOT_TOKEN": {
+        "description": "The token that [@BotFather](https://t.me/BotFather) gives you when you create a bot."
+      },
+      "CHAT_ID": {
+        "description": "Your numeric Telegram ID. Send any message to [@userinfobot](https://t.me/userinfobot) to see it."
+      },
+      "PASSWORD": {
+        "description": "A new password of **16 characters or more**. Claude asks for it once, when you connect. Save it in your password manager."
+      }
+    }
+  }
+}
